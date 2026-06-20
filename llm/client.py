@@ -46,9 +46,9 @@ import google.generativeai as genai
 load_dotenv()
 
 # Load your API key from .env
-GEMINI_API_KEY = os.getenv("GOOGLE_API_KEY")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 if not GEMINI_API_KEY:
-    raise ValueError("❌ GOOGLE_API_KEY not found in .env file!")
+    raise ValueError("❌ GEMINI_API_KEY not found in .env file!")
 
 # Configure the Gemini client
 genai.configure(api_key=GEMINI_API_KEY)
