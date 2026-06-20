@@ -15,7 +15,6 @@ load_dotenv(PROJECT_ROOT / ".env")
 
 # API Configuration
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-#GEMINI_API_KEY = "AIzaSyBAnIP-_pUCSWuXVT228uFOUEixfFWSp8s"
 
 # LLM Settings
 DEFAULT_MODEL = "gemini-2.5-flash"
