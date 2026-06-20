@@ -28,8 +28,8 @@ An intelligent AI-powered system that uses Google's Gemini Large Language Model 
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/programteam-cn/Project-1-Scam_Detection.git
-   cd Project-1-Scam_Detection
+   git clone https://github.com/tanmtand/scam-detector.git
+   cd scam-detector
    ```
 
 2. **Create virtual environment**
